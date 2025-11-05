@@ -1,0 +1,111 @@
+---
+const siteTitle = "Pan & Pixel";
+const siteDescription = "Food photography and delicious recipes";
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content={siteDescription}>
+    <title>{siteTitle}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .hero {
+            text-align: center;
+            padding: 3rem 0;
+        }
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+        .recipes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .recipe-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .recipe-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .recipe-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .recipe-content {
+            padding: 1.5rem;
+        }
+        .recipe-content h3 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+        .recipe-content p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>{siteTitle}</h1>
+        <p>{siteDescription}</p>
+    </header>
+    
+    <main>
+        <div class="hero">
+            <h2>Welcome to Pan & Pixel</h2>
+            <p>Where culinary art meets photography</p>
+        </div>
+
+        <section class="recipes-grid">
+    <a href="/recipes/chocolate-chip-cookies" style="text-decoration: none; color: inherit;">
+        <div class="recipe-card">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" alt="Chocolate Chip Cookies">
+            <div class="recipe-content">
+                <h3>Classic Chocolate Chip Cookies</h3>
+                <p>Perfectly chewy chocolate chip cookies with crispy edges and soft centers.</p>
+            </div>
+        </div>
+    </a>
+</section>
+    </main>
+</body>
+</html>

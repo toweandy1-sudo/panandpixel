@@ -1,0 +1,57 @@
+---
+import RecipeLayout from '../../layouts/RecipeLayout.astro';
+
+const frontmatter = {
+  title: "Classic Chocolate Chip Cookies",
+  description: "Perfectly chewy chocolate chip cookies with crispy edges and soft centers. A timeless favorite!",
+  date: "2024-11-04",
+  image: "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=800",
+  category: "Dessert",
+  prepTime: "PT15M",
+  cookTime: "PT12M",
+  totalTime: "PT27M",
+  servings: "24 cookies",
+  ingredients: [
+    "2 1/4 cups all-purpose flour",
+    "1 tsp baking soda",
+    "1 tsp salt",
+    "1 cup (2 sticks) butter, softened",
+    "3/4 cup granulated sugar",
+    "3/4 cup packed brown sugar",
+    "2 large eggs",
+    "2 tsp vanilla extract",
+    "2 cups chocolate chips"
+  ],
+  instructions: [
+    "Preheat oven to 375°F (190°C).",
+    "In a small bowl, combine flour, baking soda, and salt. Set aside.",
+    "In a large bowl, beat butter and both sugars until creamy.",
+    "Add eggs and vanilla extract to the butter mixture and beat well.",
+    "Gradually blend in the flour mixture.",
+    "Stir in chocolate chips.",
+    "Drop rounded tablespoons of dough onto ungreased baking sheets.",
+    "Bake for 9-11 minutes or until golden brown.",
+    "Cool on baking sheets for 2 minutes, then transfer to wire racks."
+  ]
+};
+---
+
+<RecipeLayout frontmatter={frontmatter}>
+  <p>These chocolate chip cookies are the ultimate comfort food. The secret to their perfection is using a combination of white and brown sugar, which gives them the perfect texture - crispy on the outside and wonderfully chewy on the inside.</p>
+
+  <h2>Tips for Success</h2>
+  <ul>
+    <li>Don't overbake! Remove them when they're just barely golden.</li>
+    <li>Let the dough rest in the fridge for 30 minutes for even better results.</li>
+    <li>Use good quality chocolate chips or chunks for the best flavor.</li>
+  </ul>
+
+  <p>Enjoy these warm with a glass of cold milk! 🍪</p>
+</RecipeLayout>
+```
+
+4. **Save the file**
+
+5. **Refresh your browser at:**
+```
+   http://localhost:4321/recipes/chocolate-chip-cookies
